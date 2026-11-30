@@ -1,0 +1,11 @@
+---
+title: "My First Quarto Document"
+author: "Adi Chaudhary"
+format: html
+---
+
+## My Header
+
+I made this through Quarto.
+
+You can do a lot of cool things in Quarto like **bold** and *italic* text.
